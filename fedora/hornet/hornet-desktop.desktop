@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Hornet Desktop
+Name[ar]=هورنيت
+Comment=Hornet from Hollow Knight keeps you company at your desk
+Comment[ar]=هورنيت يرافقك على سطح المكتب
+Keywords=Hornet;Hollow Knight;Silksong;Desk;Companion;
+Keywords[ar]=Hornet;Hollow Knight;هولو نايت;هورنيت;سيلكسونغ;
+Exec=hornet-desktop
+Icon=hornet-desktop
+Terminal=false
+Categories=Utility;Amusement;
+OnlyShowIn=GNOME;
+StartupNotify=false

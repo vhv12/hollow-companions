@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="508" viewBox="0 0 300 254">
+  <defs>
+    <linearGradient id="silk" x2=".75" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ed7780" />
+      <stop offset=".45" stop-color="#ca4358" />
+      <stop offset="1" stop-color="#862940" />
+    </linearGradient>
+    <radialGradient id="shell" cx=".37" cy=".45" r=".75">
+      <stop stop-color="#fffaf0"/><stop offset=".58" stop-color="#f8efdf"/>
+      <stop offset=".86" stop-color="#e4d5bd"/><stop offset="1" stop-color="#c4b4a1"/>
+    </radialGradient>
+  </defs>
+  <g id="back" stroke="#30212c" stroke-linecap="round" stroke-linejoin="round" transform="translate(144 136)">
+    <g id="needle">
+      <path d="M-58 53 L47 0 Q54 -6 58 -4 Q63 1 54 6 Z" fill="#d3b8ca" stroke-width="1.7" />
+      <path d="M50 2 l6 -3" fill="none" stroke-width="1.5" />
+    </g>
+  </g>
+  <g id="body" stroke="#30212c" stroke-linecap="round" stroke-linejoin="round" transform="translate(144 136)">
+    <path d="M-14 -7 Q1 -13 14 -6 Q18 7 26 15 Q37 25 44 41 Q31 50 7 53 Q-17 57 -45 44 Q-44 34 -32 22 Q-18 7 -14 -7Z" fill="url(#silk)" stroke-width="2.5" />
+    <path d="M-12 3 Q-13 23 -37 43 Q-27 46 -23 46 Q-11 34 -6 14 Q-7 32 -13 49 L-2 50 Q3 34 1 14 Q11 33 27 46 L36 42 Q16 26 10 6Z" fill="#8d2d47" stroke="none" />
+  </g>
+  <g id="sleeves" stroke="#30212c" stroke-linecap="round" stroke-linejoin="round" transform="translate(144 136)">
+    <path d="M-15 -7 Q-19 5 -30 13 L-34 25 Q-25 25 -18 20 Q-13 10 -9 4 M13 -6 Q18 6 28 12 L35 23 Q28 25 20 21 Q16 11 9 4" fill="#b93850" stroke-width="1.9" />
+    <path d="M-18 -9 Q-6 -5 14 -10 L19 -5 Q16 -1 11 4 Q0 12 -14 9 Q-16 3 -22 -4Z" fill="#a72e48" stroke-width="2.1" />
+    <path d="M-17 -5 Q-4 0 13 -6" fill="none" stroke="#eb7880" stroke-width="1.5" />
+  </g>
+  <g id="head" stroke="#30212c" stroke-linecap="round" stroke-linejoin="round" transform="translate(144 136)">
+    <path d="M-2 -4 C-19 -4 -32 -19 -38 -44 C-46 -74 -42 -99 -28 -124 Q-26 -127 -26.7 -122 C-31 -98 -26 -72 -14 -60 C-7 -53 3 -52 10 -59 C24 -74 30 -102 23 -122 Q22 -126 25 -123 C40 -103 45 -76 39 -48 C34 -23 19 -5 2 -4 Z" fill="url(#shell)" stroke="#322b2b" stroke-width="2.2"/>
+    <path d="M-32 -48 C-28 -23 -16 -10 -4 -8 C-16 -8 -30 -23 -33 -43 Z" fill="#fffaf1" stroke="none"/>
+  </g>
+  <g id="eyes" transform="translate(144 136)">
+    <g fill="#171617" stroke="none">
+      <path d="M-25 -33 C-17 -32 -8 -24 -7 -15 Q-7 -12 -10 -13 C-19 -15 -25 -23 -26 -31 Q-26 -33 -25 -33 Z"/>
+      <path d="M25 -33 C17 -32 8 -24 7 -15 Q7 -12 10 -13 C19 -15 25 -23 26 -31 Q26 -33 25 -33 Z"/>
+    </g>
+  </g>
+</svg>

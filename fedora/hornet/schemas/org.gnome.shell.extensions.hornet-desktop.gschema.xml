@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.hornet-desktop" path="/org/gnome/shell/extensions/hornet-desktop/">
+    <key name="placement" type="(biii)">
+      <default>(false, 1, 0, 0)</default>
+      <summary>Saved placement, size index, x, and y</summary>
+    </key>
+    <key name="reactions" type="b">
+      <default>true</default>
+      <summary>React to keyboard and pointer activity</summary>
+    </key>
+    <key name="typing-tilt" type="b">
+      <default>false</default>
+      <summary>Tilt the mask sideways toward a pressed key</summary>
+    </key>
+  </schema>
+</schemalist>

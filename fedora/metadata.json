@@ -1,0 +1,9 @@
+{
+  "uuid": "miso-desktop@nas",
+  "name": "Miso Desktop",
+  "description": "An animated desktop cat that reacts to keyboard activity and pointer movement.",
+  "shell-version": ["50"],
+  "version": 3,
+  "settings-schema": "org.gnome.shell.extensions.miso-desktop",
+  "gettext-domain": "miso-desktop"
+}

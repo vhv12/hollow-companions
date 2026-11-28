@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component>
+    <name>org.freedesktop.IBus.GhostDesktop</name>
+    <description>Keycap animation for the selected Hollow Companions layout</description>
+    <exec>/usr/libexec/ghost-desktop-input</exec>
+    <version>2.0.0</version>
+    <license>MIT</license>
+    <author>Hollow Companions</author>
+    <homepage>file:///usr/share/doc/hollow-companions/README.txt</homepage>
+    <textdomain>hollow-companions</textdomain>
+    <engines>
+        <engine>
+            <name>ghost-desktop-us</name>
+            <longname>Hollow Companions</longname>
+            <author>Hollow Companions</author>
+            <license>MIT</license>
+            <language>en</language>
+            <layout>us</layout>
+            <symbol>en</symbol>
+            <icon>hollow-companions</icon>
+            <description>US keyboard with live companion keycaps</description>
+        </engine>
+        <engine>
+            <name>ghost-desktop-ara</name>
+            <longname>Hollow Companions</longname>
+            <author>Hollow Companions</author>
+            <license>MIT</license>
+            <language>ar</language>
+            <layout>ara</layout>
+            <symbol>ع</symbol>
+            <icon>hollow-companions</icon>
+            <description>لوحة عربية مع تحريك مفاتيح الرفيق</description>
+        </engine>
+    </engines>
+</component>

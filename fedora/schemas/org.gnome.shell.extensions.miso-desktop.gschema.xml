@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.miso-desktop" path="/org/gnome/shell/extensions/miso-desktop/">
+    <key name="placement" type="(biii)">
+      <default>(false, 1, 0, 0)</default>
+      <summary>Saved placement, size index, x, and y</summary>
+    </key>
+  </schema>
+</schemalist>

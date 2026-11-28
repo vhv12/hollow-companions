@@ -1,0 +1,14 @@
+{
+  "uuid": "hornet-desktop@nas",
+  "name": "Hornet Desktop",
+  "description": "Hornet from Hollow Knight at a desk on your GNOME desktop.",
+  "shell-version": [
+    "50"
+  ],
+  "version": 4,
+  "version-name": "1.1.1",
+  "settings-schema": "org.gnome.shell.extensions.hornet-desktop",
+  "gettext-domain": "hornet-desktop",
+  "default-corner": "bottom-left",
+  "artwork-credit": "Hornet · Hollow Knight © Team Cherry"
+}

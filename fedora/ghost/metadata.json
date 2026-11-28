@@ -1,0 +1,14 @@
+{
+  "uuid": "ghost-desktop@nas",
+  "name": "Ghost Desktop",
+  "description": "The little Knight from Hollow Knight at a desk on your GNOME desktop.",
+  "shell-version": [
+    "50"
+  ],
+  "version": 3,
+  "version-name": "1.2.0",
+  "settings-schema": "org.gnome.shell.extensions.ghost-desktop",
+  "gettext-domain": "ghost-desktop",
+  "default-corner": "bottom-right",
+  "artwork-credit": "The Knight · Hollow Knight © Team Cherry"
+}

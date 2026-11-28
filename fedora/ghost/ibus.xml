@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component>
+    <name>org.freedesktop.IBus.GhostDesktop</name>
+    <description>Keycap animation for the selected Ghost Desktop layout</description>
+    <exec>/usr/libexec/ghost-desktop-input</exec>
+    <version>1.1.0</version>
+    <license>LicenseRef-Miso</license>
+    <author>Ghost Desktop</author>
+    <homepage>file:///usr/share/doc/ghost-desktop/README.txt</homepage>
+    <textdomain>ghost-desktop</textdomain>
+    <engines>
+        <engine>
+            <name>ghost-desktop-us</name>
+            <longname>Ghost Desktop</longname>
+            <author>Ghost Desktop</author>
+            <license>LicenseRef-Miso</license>
+            <language>en</language>
+            <layout>us</layout>
+            <symbol>en</symbol>
+            <icon>ghost-desktop</icon>
+            <description>US keyboard with live Ghost keycaps</description>
+        </engine>
+        <engine>
+            <name>ghost-desktop-ara</name>
+            <longname>Ghost Desktop</longname>
+            <author>Ghost Desktop</author>
+            <license>LicenseRef-Miso</license>
+            <language>ar</language>
+            <layout>ara</layout>
+            <symbol>ع</symbol>
+            <icon>ghost-desktop</icon>
+            <description>لوحة عربية مع تحريك مفاتيح الشبح</description>
+        </engine>
+    </engines>
+</component>

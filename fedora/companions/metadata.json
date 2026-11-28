@@ -1,0 +1,14 @@
+{
+  "uuid": "ghost-desktop@nas",
+  "name": "Hollow Companions",
+  "description": "Choose the Knight or Hornet as your desktop companion.",
+  "shell-version": [
+    "50"
+  ],
+  "version": 5,
+  "version-name": "2.0.0",
+  "settings-schema": "org.gnome.shell.extensions.ghost-desktop",
+  "gettext-domain": "hollow-companions",
+  "default-corner": "bottom-right",
+  "artwork-credit": "The Knight and Hornet · Hollow Knight © Team Cherry"
+}

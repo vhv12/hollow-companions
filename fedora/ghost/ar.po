@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Ghost Desktop 1.1.0\n"
+"PO-Revision-Date: 2026-11-27 00:00+0000\n"
+"Last-Translator: Ghost Desktop\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "React to keyboard and mouse"
+msgstr "التفاعل مع لوحة المفاتيح والماوس"
+
+msgid "Size"
+msgstr "الحجم"
+
+msgid "Small"
+msgstr "صغير"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "Large"
+msgstr "كبير"
+
+msgid "Reset position"
+msgstr "إعادة الموضع"
+
+msgid "Quit Ghost"
+msgstr "إغلاق الشبح الصغير"
+
+msgid "Artwork credits"
+msgstr "حقوق الرسم"
+
+msgid "Match keys inside apps"
+msgstr "مطابقة المفاتيح داخل التطبيقات"
+
+msgid "Arabic"
+msgstr "العربية"
+
+msgid "English (US)"
+msgstr "الإنجليزية (أمريكا)"
+
+msgid "Sign out and back in to load the Ghost keyboard layouts."
+msgstr "سجّل الخروج وادخل مجددًا حتى يتعرّف النظام على لوحتي الشبح."
+
+msgid "Tilt head while typing"
+msgstr "إمالة الرأس أثناء الكتابة"
+
+msgid "Character"
+msgstr "الشخصية"
+
+msgid "Ghost"
+msgstr "غوست"
+
+msgid "Hornet"
+msgstr "هورنيت"
+
+msgid "Quit companion"
+msgstr "إغلاق الرفيق"

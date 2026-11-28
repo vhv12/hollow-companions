@@ -1,0 +1,45 @@
+#!/bin/sh
+
+case "${0##*/}" in
+    hollow-companions) extension=ghost-desktop@nas; name="Hollow Companions"; name_ar="رفاق هولو نايت" ;;
+    hornet-desktop) extension=hornet-desktop@nas; name=Hornet; name_ar=هورنيت ;;
+    ghost-desktop) extension=ghost-desktop@nas; name="Ghost"; name_ar="الشبح الصغير" ;;
+    miku-desktop) extension=miku-desktop@nas; name=Miku; name_ar=ميكو ;;
+    *) extension=miso-desktop@nas; name=Miso; name_ar=ميسو ;;
+esac
+
+case "${LANGUAGE:-${LC_MESSAGES:-${LANG:-en}}}" in
+    ar*)
+        title=$name_ar
+        reload="سجّل الخروج من جلسة GNOME ثم ادخل مجددًا وافتح $name_ar."
+        disabled="فعّل الإضافات في تطبيق Extensions، ثم افتح $name_ar."
+        failed="تعذّر تشغيل $name_ar. تحقّق من حالة الإضافة في تطبيق Extensions."
+        ;;
+    *)
+        title="$name Desktop"
+        reload="Sign out of GNOME and sign back in, then open $title."
+        disabled="Turn on extensions in the Extensions app, then open $title."
+        failed="$name could not start. Check its status in the Extensions app."
+        ;;
+esac
+
+if ! gnome-extensions info "$extension" >/dev/null 2>&1; then
+    notify-send "$title" "$reload"
+    exit 1
+fi
+
+if [ "$(gsettings get org.gnome.shell disable-user-extensions)" = true ]; then
+    notify-send "$title" "$disabled"
+    exit 1
+fi
+
+if ! gnome-extensions enable "$extension"; then
+    notify-send "$title" "$failed"
+    exit 1
+fi
+
+if [ "$extension" = ghost-desktop@nas ] || [ "$extension" = hornet-desktop@nas ]; then
+    case "$(LC_ALL=C gnome-extensions info "$extension")" in
+        *'State: ERROR'*|*'State: OUT OF DATE'*) notify-send "$title" "$failed"; exit 1 ;;
+    esac
+fi

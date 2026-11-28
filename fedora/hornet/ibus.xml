@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component>
+    <name>org.freedesktop.IBus.HornetDesktop</name>
+    <description>Keycap animation for the selected Hornet Desktop layout</description>
+    <exec>/usr/libexec/hornet-desktop-input</exec>
+    <version>1.0.0</version>
+    <license>LicenseRef-Miso</license>
+    <author>Hornet Desktop</author>
+    <homepage>file:///usr/share/doc/hornet-desktop/README.txt</homepage>
+    <textdomain>hornet-desktop</textdomain>
+    <engines>
+        <engine>
+            <name>hornet-desktop-us</name>
+            <longname>Hornet Desktop</longname>
+            <author>Hornet Desktop</author>
+            <license>LicenseRef-Miso</license>
+            <language>en</language>
+            <layout>us</layout>
+            <symbol>en</symbol>
+            <icon>hornet-desktop</icon>
+            <description>US keyboard with live Hornet keycaps</description>
+        </engine>
+        <engine>
+            <name>hornet-desktop-ara</name>
+            <longname>Hornet Desktop</longname>
+            <author>Hornet Desktop</author>
+            <license>LicenseRef-Miso</license>
+            <language>ar</language>
+            <layout>ara</layout>
+            <symbol>ع</symbol>
+            <icon>hornet-desktop</icon>
+            <description>لوحة عربية مع تحريك مفاتيح هورنيت</description>
+        </engine>
+    </engines>
+</component>

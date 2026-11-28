@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Ghost Desktop
+Name[ar]=الشبح الصغير
+Comment=The Knight from Hollow Knight keeps you company at your desk
+Comment[ar]=فارس هولو نايت يرافقك على سطح المكتب
+Keywords=Ghost;Hollow Knight;Little Ghost;Desk;Companion;
+Keywords[ar]=Ghost;Hollow Knight;هولو نايت;فارس;غوست;شبح;
+Exec=ghost-desktop
+Icon=ghost-desktop
+Terminal=false
+Categories=Utility;Amusement;
+OnlyShowIn=GNOME;
+StartupNotify=false

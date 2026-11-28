@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Miso Desktop
+Name[ar]=ميسو
+Comment=An animated desktop cat
+Comment[ar]=قط متحرك لسطح المكتب
+Exec=miso-desktop
+Icon=miso-desktop
+Terminal=false
+Categories=Utility;Amusement;
+OnlyShowIn=GNOME;
+StartupNotify=false

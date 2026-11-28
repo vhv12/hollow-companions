@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Hollow Companions
+Name[ar]=رفاق هولو نايت
+Comment=Choose Ghost or Hornet for your desktop
+Comment[ar]=اختر غوست أو هورنيت لسطح المكتب
+Keywords=Ghost;Hornet;Hollow Knight;Companion;
+Keywords[ar]=غوست;هورنيت;هولو نايت;
+Exec=hollow-companions
+Icon=hollow-companions
+Terminal=false
+Categories=Utility;Amusement;
+OnlyShowIn=GNOME;
+StartupNotify=false

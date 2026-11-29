@@ -1,3 +1,10 @@
-Hollow Companions for Fedora Workstation 44 / GNOME 50
+Hollow Companions on Fedora 44
 
-Open Hollow Companions from Applications. Right-click the companion and select Character to choose Ghost or Hornet. Your selection is saved. Drag the companion to move it. Use Match keys inside apps to select the companion Arabic or English input source. After upgrading the old extensions, sign out and back in to load the new code and input component.
+Open Hollow Companions from Applications. Drag your companion to move it.
+Right-click it and choose Character to switch between Ghost and Hornet.
+Your choice is saved.
+
+To pick an English or Arabic input source, open Match keys inside apps.
+
+If you upgraded from the standalone Ghost or Hornet package, sign out of
+GNOME and back in before opening the app.

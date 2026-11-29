@@ -1,21 +1,20 @@
-Hollow Companions for Windows
+Hollow Companions on Windows
 
-Getting started
-Extract the ZIP file and run HollowCompanions.exe. Ghost appears in the lower-right corner of your desktop. The app is designed for 64-bit Windows 10 (version 1703 or later) and Windows 11.
+Unzip the download and run HollowCompanions.exe. Ghost appears in the
+lower-right corner of the desktop. The app runs on 64-bit Windows 10
+(version 1703 or later) and Windows 11.
 
-Choosing a character
-Right-click the companion and open Character to choose Ghost or Hornet. The app remembers your choice the next time you open it.
+Drag your companion to move it. Right-click it and open Character to
+switch to Hornet or back to Ghost. The same menu lets you change the
+size, turn reactions or head tilt on or off, and quit.
 
-Keyboard and mouse
-Try typing in a text editor. Your companion reaches for each key and shows the character you typed, including changes from Shift and Caps Lock. Move the mouse or click either button to see the companion react.
+Try typing in a text editor or clicking either mouse button. The little
+keyboard shows the character you typed, including Shift and Caps Lock.
+Under Keyboard preview, Follow active window uses the current layout.
+You can also pick Arabic (101) or English (US) yourself.
 
-Under Keyboard preview, select Follow active window to switch automatically between Arabic and English. If the preview shows the wrong layout for an app, select Arabic (101) or English (US) manually.
+The app uses key presses for the animation and hides the key preview in
+fields Windows reports as protected. It saves your character, position,
+size, and animation settings in your Windows account.
 
-Desktop controls
-Drag the companion with the left mouse button to move it. Right-click to change Size, enable Tilt head while typing so the companion leans toward the pressed key, or turn off React to keyboard and mouse. Select Quit Hollow Companions to close the app.
-
-Privacy and settings
-Keystrokes are used only to animate the companion. The key preview is hidden when the focused app identifies the input field as protected. Your character, position, size, and animation preferences are saved in your Windows account.
-
-Credits
-Hollow Knight, the Knight, and Hornet are creations of Team Cherry. Hollow Companions is an unofficial personal desktop companion.
+Hollow Knight, the Knight, and Hornet belong to Team Cherry.

@@ -11,9 +11,9 @@ An unofficial desktop companion for Fedora Workstation and Windows. Choose Ghost
 
 ## Preview
 
-![Ghost and Hornet reacting to typed keys on the GNOME desktop](docs/desktop-preview.png)
+![Ghost and Hornet typing and reaching for the mouse on Fedora](docs/desktop-preview.gif)
 
-Ghost and Hornet each type along with you on a miniature keyboard. Choose either character from the app’s right-click menu. Both poses above were captured in Hollow Companions on Fedora.
+Ghost and Hornet each type along with you on a miniature keyboard. Choose either character from the app’s right-click menu. This loop shows both characters in action on Fedora.
 
 ## Install
 
